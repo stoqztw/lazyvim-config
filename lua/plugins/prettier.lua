@@ -4,7 +4,7 @@ return {
     opts = {
       formatters = {
         prettier = {
-          prepend_args = { "--use-tabs", "--tab-width", "4" },
+          prepend_args = { "--use-tabs", "--tab-width", "4", "--print-width", "120" },
         },
       },
     },
